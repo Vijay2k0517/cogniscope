@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cream: #FFF9E8;
+    --white: #FFFFFF;
+    --beige: #F5EEDC;
+    --coffee-bean: #4B2E2F;
+    --espresso-brown: #2C1A13;
+
+    --background: var(--cream);
+    --foreground: var(--coffee-bean);
+    --card: var(--white);
+    --card-foreground: var(--coffee-bean);
+    --primary: var(--espresso-brown);
+    --primary-foreground: var(--cream);
+    --secondary: var(--beige);
+    --secondary-foreground: var(--espresso-brown);
+    --muted: var(--beige);
+    --muted-foreground: var(--coffee-bean);
+    --accent: var(--coffee-bean);
+    --accent-foreground: var(--cream);
+    --border: #D4C5B9;
+    --input: #D4C5B9;
+    --ring: var(--espresso-brown);
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
